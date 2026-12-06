@@ -1,0 +1,6 @@
+{
+  "name": "VocalStudio",
+  "description": "Text-to-speech voice studio powered by your ElevenLabs personal and cloned voices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
